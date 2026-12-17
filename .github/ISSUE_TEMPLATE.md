@@ -11,8 +11,8 @@ terminal output
 
 ## Verbose log
 
-1. Download https://github.com/kisslinux/kiss/raw/master/kiss
-2. Run `env KISS_PROMPT=0 sh -x ./kiss <arguments> > log 2>&1`
+1. Download the `bidonov` script from the BidonaOS package-manager repository.
+2. Run `env BIDONOV_PROMPT=0 sh -x ./bidonov <arguments> > log 2>&1`
 2. Upload the contents of `log`.
 
 ---

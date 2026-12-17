@@ -3,7 +3,7 @@
 
 [ "$1" ] || set -- "${PWD##*/}"
 
-cd "$KISS_ROOT/var/db/kiss/installed"
+cd "$BIDONOV_ROOT/var/db/bidonov/installed"
 
 grep -E "^$1( |$)"  -- */depends
 

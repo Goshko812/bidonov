@@ -1,0 +1,5 @@
+BidonaOS Documentation
+======================
+
+See package-manager.txt for bidonov usage and package-system.txt for the recipe
+format. System installation and administration documentation is forthcoming.

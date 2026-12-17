@@ -1,0 +1,11 @@
+#!/bin/sh -ef
+# Display all files owned by a package
+
+pkg=${1:-"${PWD##*/}"}
+
+bidonov list "$pkg" >/dev/null || {
+    printf 'usage: bidonov-manifest [pkg]\n' >&2
+    exit 1
+}
+
+cat "$BIDONOV_ROOT/var/db/bidonov/installed/$pkg/manifest" 2>/dev/null

@@ -6,4 +6,4 @@ jobs:
         steps:
             - uses: actions/checkout@v1
             - name: Run shellcheck.
-              run: shellcheck kiss contrib/*
+              run: shellcheck bidonov contrib/*

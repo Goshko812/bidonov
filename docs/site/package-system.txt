@@ -1,0 +1,19 @@
+BidonaOS Package System
+=======================
+
+A package is a directory containing a build script and metadata files:
+
+    package/
+        build
+        version
+        sources
+        checksums
+        depends
+
+The build script installs files beneath the destination directory provided as
+its first argument. The version file begins with the upstream package version
+and a recipe revision. Dependencies are listed in depends; sources lists source
+URLs or Git repositories.
+
+Repositories are directories containing package directories. bidonov searches
+the repositories listed in BIDONOV_PATH, in order.

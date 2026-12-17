@@ -1,14 +1,14 @@
 |/
-|\ISS LINUX                                          https://kisslinux.github.io
+|\ BidonaOS
 ________________________________________________________________________________
 
 
 Package Manager
 ________________________________________________________________________________
 
-KISS' tiny package manager.
+BidonaOS package manager, bidonov.
 
 Documentation:
 
-- https://kisslinux.github.io/package-manager
-- https://kisslinux.github.io/package-system
+- Documentation is being rewritten for BidonaOS.
+- The package format and manager behavior are initially based on BIDONOV Linux.

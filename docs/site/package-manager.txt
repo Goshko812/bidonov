@@ -1,0 +1,23 @@
+BidonaOS Package Manager
+=======================
+
+bidonov is the POSIX-shell package manager used by BidonaOS.
+
+Usage
+-----
+
+    bidonov [a|b|c|d|i|l|r|s|u|v] [package]...
+
+Actions include alternatives, build, checksum, download, install, list, remove,
+search, update and version. Run bidonov with no arguments for command help.
+
+Configuration
+-------------
+
+Configuration is provided through environment variables. BIDONOV_PATH is a
+colon-separated list of package repositories. BIDONOV_ROOT selects an alternate
+installation root. Other BIDONOV_* variables configure prompts, compression,
+temporary directories, downloads and build behavior.
+
+Repositories and package recipes are maintained in the BidonaOS package
+repository. Review recipe changes before building or installing packages.
