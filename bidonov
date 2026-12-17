@@ -444,7 +444,7 @@ pkg_source_url() {
 
 pkg_source_git() {
     com=${2##*[@#]}
-    com=${com#${2%[#@]*}}
+    com=${com#"${2%[#@]*}"}
 
     log "$repo_name" "Checking out ${com:-FETCH_HEAD}"
 
@@ -1799,7 +1799,7 @@ args() {
             # of the current directory as the package name and add the parent
             # directory to the running process' BIDONOV_PATH.
             case ${action%%"${action#?}"}-$# in [!l]-0)
-                export BIDONOV_PATH=${PWD%/*}:$BIDONOV_PATH
+                export BIDONOV_PATH="${PWD%/*}:$BIDONOV_PATH"
                 set -- "${PWD##*/}"
             esac
 
@@ -1807,7 +1807,7 @@ args() {
             # files may differ when repositories change. Removal is not dependent on
             # the state of the repository.
             case $action in r|remove)
-                export BIDONOV_PATH=$sys_db:$BIDONOV_PATH
+                export BIDONOV_PATH="$sys_db:$BIDONOV_PATH"
             esac
 
             # Order the argument list based on dependence.

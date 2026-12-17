@@ -26,5 +26,5 @@ shift "$num"
 }
 
 printf 'found  package in %s\n' "$1"
-cp -Lrf "$1" .
+cp -LRf "$1" .
 printf 'forked package to %s\n' "$PWD/$pkg"
